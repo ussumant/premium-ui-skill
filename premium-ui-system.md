@@ -363,7 +363,7 @@ export default function App() {
 
 ### Adapting to Different Products
 
-The tokens above default to "warm premium" (Hoomanely). To adapt:
+The tokens above default to "warm premium" (health/wellness). To adapt:
 
 **For fintech/serious:**
 - Swap Instrument Serif -> Space Grotesk or Syne
